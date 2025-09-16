@@ -1,0 +1,83 @@
+=== TRANG 3 ===
+Raw text:
+  0: VAECO 
+  1: Ngân hàng Docwise Type 1  
+  3: Type 1_1. Ngữ pháp chung 
+  4: Page 3 / 38 
+  6:      C. CONTROL SPOILER HANDLE 
+  7: 17. Choose the correct group of words. 
+  8:      A. RIGHT UPPER TRAILING EDGE 
+  9:      B. UPPER RIGHT TRAILING EDGE 
+ 10:      C. TRAILING EDGE UPPER RIGHT  
+ 11: 18. Choose the correct group of words. 
+ 12:      A. NOSE GEAR INTERPHONE BOX 
+ 13:      B. NOSE GEAR BOX INTERPHONE 
+ 14:      C. INTERPHONE BOX NOSE GEAR 
+ 15: 19. Choose the correct group of words. 
+ 17:      A. AFT BULKHEAD PRESSURE 
+ 18:      B. AFT PRESSURE BULKHEAD 
+ 19:      C. PRESSURE BULKHEAD AFT 
+ 20: 20. 
+ 21: Choose the correct group of words. 
+ 22:     A. DISPLAY LOWER UNIT 
+ 23:     B. LOWER DISPLAY UNIT  
+ 24:     C. DISPLAY UNIT LOWER 
+ 25: 21. Choose the correct group of words. 
+ 26:     A. GEAR MAIN DOORS 
+ 27:     B. DOORS MAIN GEAR 
+ 28:     C. MAIN GEAR DOORS  
+ 29: 22. Choose the correct group of words. 
+ 30: A. LIGHTING EXTERIOR CONTROL PANEL 
+ 31: B. CONTROL PANEL EXTERIOR LIGHTING 
+ 32: C. EXTERIOR LIGHTING CONTROL PANEL 
+ 33: 23. Choose the correct group of words. 
+ 34: A. POWER GROUND RECEPTACLE ACCESS DOOR 
+ 35: B. GROUND POWER RECEPTACLE ACCESS DOOR 
+ 36: C. ACCESS DOOR GROUND POWER RECEPTACLE 
+ 37: 24. Choose the correct group of words. 
+ 38: A. CABIN SYSTEM TEST AND COCKPIT 
+ 39: B. CABIN SYSTEM AND COCKPIT TEST 
+ 40: C. COCKPIT AND CABIN SYSTEM TEST 
+ 41: 25. Choose the correct group of words. 
+
+==================================================
+Structured text:
+Block 0, Line 0: VAECO
+Block 0, Line 1: Ngân hàng Docwise Type 1
+Block 2, Line 0: Type 1_1. Ngữ pháp chung
+Block 2, Line 1: Page 3 / 38
+Block 4, Line 0: C. CONTROL SPOILER HANDLE
+Block 5, Line 0: 17. Choose the correct group of words.
+Block 6, Line 0: A. RIGHT UPPER TRAILING EDGE
+Block 7, Line 0: B. UPPER RIGHT TRAILING EDGE
+Block 8, Line 0: C. TRAILING EDGE UPPER RIGHT
+Block 9, Line 0: 18. Choose the correct group of words.
+Block 10, Line 0: A. NOSE GEAR INTERPHONE BOX
+Block 11, Line 0: B. NOSE GEAR BOX INTERPHONE
+Block 12, Line 0: C. INTERPHONE BOX NOSE GEAR
+Block 13, Line 0: 19. Choose the correct group of words.
+Block 14, Line 0: A. AFT BULKHEAD PRESSURE
+Block 15, Line 0: B. AFT PRESSURE BULKHEAD
+Block 16, Line 0: C. PRESSURE BULKHEAD AFT
+Block 17, Line 0: 20.
+Block 17, Line 1: Choose the correct group of words.
+Block 18, Line 0: A. DISPLAY LOWER UNIT
+Block 19, Line 0: B. LOWER DISPLAY UNIT
+Block 20, Line 0: C. DISPLAY UNIT LOWER
+Block 21, Line 0: 21. Choose the correct group of words.
+Block 22, Line 0: A. GEAR MAIN DOORS
+Block 23, Line 0: B. DOORS MAIN GEAR
+Block 24, Line 0: C. MAIN GEAR DOORS
+Block 25, Line 0: 22. Choose the correct group of words.
+Block 26, Line 0: A. LIGHTING EXTERIOR CONTROL PANEL
+Block 27, Line 0: B. CONTROL PANEL EXTERIOR LIGHTING
+Block 28, Line 0: C. EXTERIOR LIGHTING CONTROL PANEL
+Block 29, Line 0: 23. Choose the correct group of words.
+Block 30, Line 0: A. POWER GROUND RECEPTACLE ACCESS DOOR
+Block 31, Line 0: B. GROUND POWER RECEPTACLE ACCESS DOOR
+Block 32, Line 0: C. ACCESS DOOR GROUND POWER RECEPTACLE
+Block 33, Line 0: 24. Choose the correct group of words.
+Block 34, Line 0: A. CABIN SYSTEM TEST AND COCKPIT
+Block 35, Line 0: B. CABIN SYSTEM AND COCKPIT TEST
+Block 36, Line 0: C. COCKPIT AND CABIN SYSTEM TEST
+Block 37, Line 0: 25. Choose the correct group of words.

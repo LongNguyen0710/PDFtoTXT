@@ -1,0 +1,10 @@
+001,Nguyen Van An,01/01/1990
+002,Tran Thi Bao Chau,15/02/1992
+003,Le Van Canh,20/03/1988
+004,Pham Thi Du,10/04/1995
+005,Vu Minh Anh,25/05/1993
+006,Hoang Van Pha,30/06/1985
+007,Dang Thi Gai,05/07/1990
+008,Bui Van Hai,12/08/1987
+009,Do Thi Y,18/09/1994
+010,Ngo Van Khanh,22/10/1991

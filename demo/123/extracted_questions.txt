@@ -1,0 +1,1763 @@
+-- 0. 3. Choose the correct group of words.
+A. FUEL INTEGRAL TANK
+B. FUEL TANK INTEGRAL
+C. INTEGRAL FUEL TANK
+Dap an: C
+
+-- 1. 4. Choose the correct group of words.
+A. RIGHT OUTER WING
+B. WING RIGHT OUTER
+C. OUTER RIGHT WING
+Dap an: C
+
+-- 2. 5. . Choose the correct group of words.
+A. INNER RIGHT WING TRAILING EDGE
+B. TRAILING EDGE INNER RIGHT WING
+C. RIGHT INNER TRAILING EDGE WING
+Dap an: C
+
+-- 3. 6. Choose the correct group of words.
+A. TIP RIGHT WING
+B. RIGHT WING TIP
+C. WING RIGHT TIP
+Dap an: C
+
+-- 4. 7. Choose the correct group of words.
+A. LEFT FORWARD PASSENGER DOOR
+B. PASSENGER DOOR LEFT FORWARD
+C. FORWARD LEFT PASSENGER DOOR
+Dap an: C
+
+-- 5. 1 Type 1_1. Ngữ pháp chung Page 2 / 38
+A. SAFETY PIN GROUND NOSE GEAR
+B. GROUND NOSE GEAR SAFETY PIN
+C. NOSE GEAR GROUND SAFETY PIN
+Dap an: C
+
+-- 6. 11. Choose the correct group of words.
+A. LIGHT INNER MARKER
+B. INNER MARKER LIGHT
+C. MARKER INNER LIGHT
+Dap an: C
+
+-- 7. 13. Choose the correct group of words.
+A. LEFT HAND WING TIP FAIRING
+B. TIP FAIRING LEFT HAND WING
+C. LEFT HAND WING FAIRING TIP
+Dap an: C
+
+-- 8. 15. Choose the correct group of words.
+A. LEFT HAND WING FAIRING TIP
+B. TIP FAIRING LEFT HAND WING
+C. LEFT HAND WING TIP FAIRING
+Dap an: C
+
+-- 9. 17. Choose the correct group of words.
+A. RIGHT UPPER TRAILING EDGE
+B. UPPER RIGHT TRAILING EDGE
+C. TRAILING EDGE UPPER RIGHT
+Dap an: C
+
+-- 10. 20. Choose the correct group of words.
+A. DISPLAY LOWER UNIT
+B. LOWER DISPLAY UNIT
+C. DISPLAY UNIT LOWER
+Dap an: C
+
+-- 11. 21. Choose the correct group of words.
+A. GEAR MAIN DOORS
+B. DOORS MAIN GEAR
+C. MAIN GEAR DOORS
+Dap an: C
+
+-- 12. 27. Choose the correct group of words
+A. REVERSE OPERATION OR NORMAL THRUST
+B. NORMAL REVERSE OR THRUST OPERATION
+C. NORMAL OR REVERSE THRUST OPERATION
+Dap an: C
+
+-- 13. 31. Choose the correct group of words.
+A. PIPE SHROUD DRAINAGE TRIM FUEL
+B. FUEL TRIM PIPE SHROUD DRAINAGE
+C. FUEL PIPE TRIM DRAINAGE SHROUD
+Dap an: C
+
+-- 14. 32. Choose the correct group of words.
+A. DEFUEL REFUEL ISOLATION VALVES
+B. REFUEL DEFUEL VALVES ISOLATION
+C. REFUEL DEFUEL ISOLATION VALVES
+Dap an: C
+
+-- 15. 36. Choose the correct group of words.
+A. GREEN FIRE SHUT-OFF VALVE
+B. FIRE SHUT-OFF GREEN VALVE
+C. SHUT-OFF VALVE GREEN FIRE
+Dap an: C
+
+-- 16. 40. Choose the correct group of words.
+A. DOWN LOADING AND UP SYSTEM DATA
+B. SYSTEM LOADING UP AND DOWN DATA
+C. UP AND DOWN DATA LOADING SYSTEM
+Dap an: C
+
+-- 17. 43. Choose the correct group of words.
+A. ROUND TYPE SEAL HOSE
+B. ROUND HOSE TYPE SEAL
+C. SEAL TYPE ROUND HOSE
+Dap an: C
+
+-- 18. 45. Bird strikes can damage the fan blades
+A. The fan is damaged bird strikes.
+B. The fan can damaged by bird strikes.
+C. The fan can be damaged by bird strikes.
+Dap an: C
+
+-- 19. 46. The servos are powered by three hydraulic systems.
+A. The servos power three hydraulic systems.
+B. Three hydraulic systems power the servos.
+C. Three hydraulic systems are powered by the servos.
+Dap an: C
+
+-- 20. 48. Smoke is detected by an optical sensor
+A. An optical sensor detects smoke.
+B. An optical sensor is detected smoke.
+C. An optical sensor is detecting smoke.
+Dap an: C
+
+-- 21. 49. The catering truck brings the beverages to the aircraft.
+A. The beverages to aircraft is brought by catering truck.
+B. The beverages to aircraft are bring by catering truck.
+C. The beverages to the aircraft are brought by the catering truck.
+Dap an: C
+
+-- 22. 51. The control cables are activated by the outboard control valve quadrant.
+A. The outboard control valve quadrant is activated the control cables
+B. The outboard control valve quadrant actives the control cables
+C. The outboard control valve quadrant activates the control cables
+Dap an: C
+
+-- 23. 1 Type 1_1. Ngữ pháp chung Page 7 / 38 C. You must be safed the C/B 53. You must set the master switch to OFF.
+A. The master switch must be set to OFF
+B. The switch must be set to OFF by the master
+C. The master switch must set to OFF by you.
+Dap an: C
+
+-- 24. 54. Bird strikes can damage the fan blades.
+A. The fan is damaged bird strikes.
+B. The fan can damaged by bird strikes.
+C. The fan can be damaged by bird strikes.
+Dap an: C
+
+-- 25. 55. The length of the fuselage is 37.57 m
+A. The fuselage is 37.57 m long
+B. 37.57 m length is the fuselage
+C. The fuselage’s long is
+Dap an: C
+
+-- 26. 57. Smoke is detected by an optical sensor
+A. An optical sensor is detected smoke.
+B. An optical sensor detects smoke.
+C. An optical sensor is detecting smoke.
+Dap an: C
+
+-- 27. 58. The catering truck brings the beverages to the aircraft.
+A. The beverages to the aircraft is brought by the catering truck.
+B. The beverages to the aircraft are brought by the catering truck.
+C. The beverages are to the aircraft brought by the catering truck.
+Dap an: C
+
+-- 28. 3000 psi hydraulic fluid directs the metering valve to the actuator B. The metering valve directs 3000 psi hydraulic fluid to the actuator C. 3000 psi hydraulic fluid directs to the actuator the metering valve 60. entering the system/to prevent oil/seals/are installed
+A. Seals entering the system are installed to prevent oil
+B. To prevent oil seals are installed entering the system.
+C. Seals are installed to prevent oil entering the system.
+Dap an: C
+
+-- 29. 61. controls/to dampen yaw axis movement/the yaw damper system/the rudder
+A. To dampen yaw axis movement the yaw damper system controls the rudder
+B. The yaw damper system controls the rudder to dampen yaw axis movement
+C. The rudder controls the yaw damper system to dampen yaw axis movement.
+Dap an: C
+
+-- 30. 62. a signal/the sensor/to turn on the red warning/provides
+A. The sensor provides a signal to turn on the red warning
+B. A signal provides the sensor to turn on the red warning
+C. To turn on the red warning the sensor provides a signal
+Dap an: C
+
+-- 31. 63. the push-button/the system/pushing/resets
+A. The push-button resets the system pushing
+B. Pushing the system resets the push-button
+C. Pushing the push-button resets the system
+Dap an: C
+
+-- 32. 1 Type 1_1. Ngữ pháp chung Page 8 / 38 C. The valve opens and closes an electrical motor to control the fuel flow 65. the bleed air temperature/a pre-cooler/controls.
+A. Controls the bleed air temperature a pre-cooler.
+B. The bleed air temperature a pre-cooler controls.
+C. A pre-cooler controls the bleed air temperature.
+Dap an: C
+
+-- 33. 66. with two fasteners/the seat unit/to the seat track/an attachment fitting/attaches. (level 2)
+A. The seat unit with two fasteners to the seat track an attachment fitting attaches.
+B. An attachment fitting with two fasteners to the seat track attaches the seat unit.
+C. An attachment fitting attaches the seat unit to the seat track with two fasteners.
+Dap an: C
+
+-- 34. 67. inhibits/ an electronic device/ of several transmitters/ the simultaneous selection.
+A. The simultaneous selection inhibits of several transmitters an electronic device.
+B. An electronic device inhibits the simultaneous selection of several transmitters.
+C. An electronic device of several transmitters the simultaneous selection inhibits.
+Dap an: C
+
+-- 35. 115 V 400 Hz current into high voltage, pulsating current to enable ignition. B. To enable ignition into high voltage, pulsating current transform the 115 V 400 Hz current the exciters. C. To enable ignition into high voltage, pulsating current transform the exciters the 115 V 400 Hz current. 69. from the engine HP compressor/by a heat exchange process/cools/the pre- cooler/the hot air.
+A. The hot air cools the pre-cooler from the engine HP compressor by a heat exchange process.
+B. The pre-cooler cools the hot air from the engine HP compressor by a heat exchange process.
+C. Cools the hot air by a heat exchange process the pre-cooler from the engine HP compressor.
+Dap an: C
+
+-- 36. 1 Type 1_1. Ngữ pháp chung Page 9 / 38 C. The gear system permits one motor to drive the valve if the other motor does not operate. 73. the position/two switches/according to a logic/give.
+A. According to a logic two switches give the position.
+B. Two switches give the position according to a logic.
+C. Give two switches the position according to a logic.
+Dap an: C
+
+-- 37. 76. Choose the correct sentence:
+A. The oil level be replenished after each flight.
+B. The oil level replenish after each flight.
+C. The oil level should be replenished after each flight.
+Dap an: C
+
+-- 38. 77. Choose the correct sentence:
+A. The main gear could be towed from the aircraft.
+B. The aircraft towed from the main gear.
+C. The aircraft could be towed from the main gear.
+Dap an: C
+
+-- 39. 78. Choose the correct sentence:
+A. Stabilizer position indicated by trim indicators.
+B. Stabilizer position is indicated by trim indicators.
+C. Stabilizer position indicates by trim indicators.
+Dap an: C
+
+-- 40. 79. Choose the correct sentence:
+A. Aileron Trim switches must be operated together.
+B. Aileron Trim switches must operated together.
+C. Aileron Trim switches must operate together.
+Dap an: C
+
+-- 41. 80. Choose the correct sentence:
+A. The air intakes must be inspected for any damage.
+B. Any damage must be inspected for the air intakes.
+C. The air intakes inspect any damage.
+Dap an: C
+
+-- 42. 81. Choose the correct sentence:
+A. The control cables activates the outboard control valve quadrant .
+B. The outboard control valve quadrant is activated by the control cables.
+C. The outboard control valve quadrant activates the control cables.
+Dap an: C
+
+-- 43. 82. Choose the correct sentence:
+A. The weather image displays on the ND.
+B. The ND display the weather image.
+C. The weather image may be displayed on the ND.
+Dap an: C
+
+-- 44. 83. Choose the correct sentence:
+A. The rudder pedals adjust a screw.
+B. The rudder pedals can be adjusted with a screw.
+C. A screw can be adjusted with the rudder pedals.
+Dap an: C
+
+-- 45. 1 Type 1_1. Ngữ pháp chung Page 10 / 38
+A. is will probably
+B. will probably
+C. are will probably
+Dap an: C
+
+-- 46. 85. Temperatures will probably drop below zero tomorrow. Careful - It …. icy!
+A. will be
+B. is will be
+C. are will be
+Dap an: C
+
+-- 47. 86. It ….. us about five hours to drive from Frankfurt to Hamburg
+A. will take
+B. is will take
+C. are will take
+Dap an: C
+
+-- 48. 87. It will take us about five hours to drive …. Frankfurt …. Hamburg
+A. from/to
+B. in/on
+C. from/in
+Dap an: C
+
+-- 49. 88. It will take us about five hours to drive …. Frankfurt …. Hamburg
+A. from/to
+B. in/on
+C. from/in
+Dap an: C
+
+-- 50. 89. It will take us ….. five hours to drive from Frankfurt to Hamburg
+A. on
+B. about
+C. in
+Dap an: C
+
+-- 51. 90. I’ll help you with your work, if you ….. It won’t take long if we do it together.
+A. to want
+B. want
+C. wants
+Dap an: C
+
+-- 52. 91. I…. you with your work, if you want. It won’t take long if we do it together.
+A. is will help
+B. ’ll help
+C. is will to help
+Dap an: C
+
+-- 53. 92. I’ll help you with your work, if you want. It won’t …... if we do it together.
+A. take tim
+B. take day
+C. take long
+Dap an: C
+
+-- 54. 93. I …... visit New York at last.
+A. am going to
+B. is going to
+C. are going to
+Dap an: C
+
+-- 55. 94. I ….. pick up the tickets today
+A. am going to
+B. is going to
+C. are going to
+Dap an: C
+
+-- 56. 95. I’m going …. visit New York at last.
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 57. 1 Type 1_1. Ngữ pháp chung Page 11 / 38 96. I’m going ... pick up the tickets today
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 58. 97. …. he going to take the job in Berlin?
+A. Am
+B. Is
+C. Are
+Dap an: C
+
+-- 59. 98. Is he going….take the job in Berlin?
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 60. 99. Is he going to take the job …. Berlin?
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 61. 100. I…. to buy the car. I think I’ll wait till next year.
+A. am not going
+B. not am going
+C. am not go
+Dap an: C
+
+-- 62. 101. I ... buy the car. I think I’ll wait till next year.
+A. is not going to
+B. are not going to
+C. am not going to
+Dap an: C
+
+-- 63. 102. I …. buy the car. I think I’ll wait till next year.
+A. am not going to
+B. not am going to
+C. am not go to
+Dap an: C
+
+-- 64. 103. I’m not going ... buy the car. I think I’ll wait till next year.
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 65. 340 course in Toulouse.
+A. am
+B. is
+C. are
+Dap an: C
+
+-- 66. 340 course in Toulouse.
+A. am leaving
+B. are leaving
+C. is leaving
+Dap an: C
+
+-- 67. 340 course in Toulouse.
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 68. 340 course in Toulouse.
+A. a
+B. an
+C. the
+Dap an: C
+
+-- 69. 340 course ... Toulouse.
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 70. 340 course in Toulouse.
+A. leave
+B. leaves
+C. leaving
+Dap an: C
+
+-- 71. 114. We are playing tennis this afternoon. …. you coming to watch?
+A. Am
+B. Is
+C. Are
+Dap an: C
+
+-- 72. 118. They …. meeting on Wednesday to discuss the problem.
+A. am
+B. is
+C. are
+Dap an: C
+
+-- 73. 1 Type 1_1. Ngữ pháp chung Page 13 / 38 C.are meeting 120. They are meeting …. Wednesday to discuss the problem.
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 74. 121. They are meeting on Wednesday …. the problem.
+A. to discuss
+B. the discuss
+C. discuss
+Dap an: C
+
+-- 75. 122. They are meeting on Wednesday to discuss …..
+A. a problem
+B. an problem
+C. the problem
+Dap an: C
+
+-- 76. 123. Our plane …. at 06:30 the next morning.
+A. arrives
+B. is arrive
+C. are arrive
+Dap an: C
+
+-- 77. 124. Our plane arrives …. 06:30 the next morning.
+A. at
+B. in
+C. on
+Dap an: C
+
+-- 78. 125. Our plane arrives at 06:30 the …. morning.
+A. in
+B. next
+C. on
+Dap an: C
+
+-- 79. 126. Our plane …. at 06:30 the next morning.
+A. arrives
+B. arrive
+C. arrived
+Dap an: C
+
+-- 80. 127. When …. the ferry depart from Dover?
+A. do
+B. does
+C. are
+Dap an: C
+
+-- 81. 128. When does the ferry depart ….. Dover?
+A. in
+B. on
+C. from
+Dap an: C
+
+-- 82. 129. When does the ferry …. Dover?
+A. depart in
+B. depart on
+C. depart from
+Dap an: C
+
+-- 83. 130. The next bus …. Heidelberg leaves this afternoon at 15:10.
+A. in
+B. to
+C. on
+Dap an: C
+
+-- 84. 1 Type 1_1. Ngữ pháp chung Page 14 / 38 C. to leave 132. The next bus to Heidelberg leaves this afternoon …. 15:10.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 85. 133. The next bus to Heidelberg leaves this afternoon at 15:10. to
+A. leaves
+B. leaves
+C. to leaving
+Dap an: C
+
+-- 86. 134. The next bus to Heidelberg leaves ... afternoon at 15:10.
+A. that
+B. the
+C. this
+Dap an: C
+
+-- 87. 136. What is GE?
+A. GE is a engine manufacturer
+B. GE is an engine manufacturer
+C. GE are an engine manufacturer
+Dap an: C
+
+-- 88. 137. Who is this man?
+A. He is a foreman
+B. He is an foreman
+C. He are a foreman
+Dap an: C
+
+-- 89. 138. What is Suaheli?
+A. Suaheli is an language
+B. Suaheli is a language
+C. Suaheli is the language
+Dap an: C
+
+-- 90. 139. What kind of a plane is this?
+A. This plane is an long-range aircraft
+B. This plane are a long-range aircraft
+C. This plane is a long-range aircraft
+Dap an: C
+
+-- 91. 140. What is this woman’s job?
+A. She is flight attendant
+B. She is an flight attendant
+C. She is a flight attendant
+Dap an: C
+
+-- 92. 142. Who am I?
+A. You are a English teacher
+B. You is a English teacher
+C. You are an English teacher
+Dap an: C
+
+-- 93. 145. What is the first of May?
+A. first of May is an holiday
+B. first of May is a holiday
+C. first of May is holiday
+Dap an: C
+
+-- 94. 152. What is Heathrow?
+A. Hearthrow are a London airport
+B. Hearthrow is an London airport
+C. Hearthrow is a London airport
+Dap an: C
+
+-- 95. 153. What is this building?
+A. This building is a maintenance hangar
+B. This building is an maintenance hangar
+C. This building is maintenance hangar
+Dap an: C
+
+-- 96. 1 Type 1_1. Ngữ pháp chung Page 16 / 38 C. they is a powerful engine 156. Susan is a pilot.
+A. She is a pilot
+B. He are a pilot
+C. It is a pilot
+Dap an: C
+
+-- 97. 157. The tires are worn
+A. He are worn
+B. They are worn.
+C. They is worn
+Dap an: C
+
+-- 98. 158. Mr. Kant and Mrs. Farmer are foremen.
+A. She is foremen
+B. He is foremen
+C. They are foremen
+Dap an: C
+
+-- 99. 159. Some airplanes are in the hangar.
+A. He is in the hangar
+B. They are in the hangar
+C. It is in the hangar
+Dap an: C
+
+-- 100. 160. That module is new.
+A. It is a new module
+B. He is a new module
+C. They are a new module
+Dap an: C
+
+-- 101. 161. These rivets are old.
+A. It is old
+B. It is old rivets
+C. They are old rivets
+Dap an: C
+
+-- 102. 165. Lars Schneider is a pilot at Lufthansa.
+A. They are a pilot at Lufthansa
+B. He is a pilot at Lufthansa
+C. He is an pilot at Lufthansa
+Dap an: C
+
+-- 103. 166. The new fasteners are in a box.
+A. It is fasteners in a box
+B. They are fasteners in a box
+C. They is fasteners in a box
+Dap an: C
+
+-- 104. 169. English is an important language.
+A. It are an important language
+B. They are an important language
+C. It is an important language
+Dap an: C
+
+-- 105. 170. Lufthansa and Iberia are airlines.
+A. It is airlines
+B. They is airlines
+C. They are airlines
+Dap an: C
+
+-- 106. 171. The Jumbo Jet is a plane.
+A. It is a plane
+B. They are a plane
+C. It are a plane
+Dap an: C
+
+-- 107. 172. Peter Keller is an airplane mechanic.
+A. It is an airplane mechanic
+B. She are an airplane mechanic
+C. He is an airplane mechanic
+Dap an: C
+
+-- 108. 173. CFM-56 and PW2000 are engines.
+A. They are engines
+B. It are engines
+C. It is engines
+Dap an: C
+
+-- 109. 174. Sandra is an electrician at LH.
+A. He an electrician at LH
+B. She is an electrician at LH
+C. It is an electrician at LH
+Dap an: C
+
+-- 110. 319 is a modern plane.
+A. It is modern plane
+B. It is a modern plane
+C. It is an modern plane
+Dap an: C
+
+-- 111. 177. NLG and MLG are abbreviations.
+A. It is abbreviations
+B. They is abbreviations
+C. They are abbreviations
+Dap an: C
+
+-- 112. 1 Type 1_1. Ngữ pháp chung Page 18 / 38 C. Susan is flight attendants 180. Jennifer Lopez is an actress.
+A. They are an actress
+B. She is an actress
+C. He is an actress
+Dap an: C
+
+-- 113. 181. Linate is an airport in Milan.
+A. It is an airport in Milan
+B. It is a airport in Milan
+C. It is airport in Milan
+Dap an: C
+
+-- 114. 184. Elevators and ailerons are primary flight controls.
+A. They is primary flight controls
+B. It is primary flight controls
+C. They are primary flight controls
+Dap an: C
+
+-- 115. 187. Flaps and slats are control surfaces.
+A. It is control surfaces
+B. They control surfaces
+C. They are control surfaces
+Dap an: C
+
+-- 116. 188. The crane is Lufthansa‘s logo.
+A. They are Lufthansa’s logo
+B. It is Lufthansa’s logo
+C. It Lufthansa’s logo
+Dap an: C
+
+-- 117. 189. Winglets are at the end of the wings.
+A. They are at the end of the wings
+B. It is at the end of the wings
+C. They at the end of the wings
+Dap an: C
+
+-- 118. 190. He worked …...MTU ten years ago
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 119. 1 Type 1_1. Ngữ pháp chung Page 19 / 38 C. at 192. The engine oil is………. the can.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 120. 193. I went to Cologne………..car
+A. in
+B. by
+C. at
+Dap an: C
+
+-- 121. 194. I will meet my colleague……….. the terminal.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 122. 195. I went to Rome………plane.
+A. by
+B. on
+C. at
+Dap an: C
+
+-- 123. 196. He is cleaning the bulb………..using a special liquid.
+A. in
+B. by
+C. at
+Dap an: C
+
+-- 124. 197. I was here……..seven o’clock.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 125. 198. There are antennas……the roof.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 126. 199. The carpet is……..the floor
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 127. 200. We don’t smoke…. our workshop.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 128. 201. I get a telephone line……pushing the button
+A. in
+B. by
+C. at
+Dap an: C
+
+-- 129. 202. Passengers don’t smoke…….board of Lufthansa aircraft.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 130. 1 Type 1_1. Ngữ pháp chung Page 20 / 38 C. at 204. There was a lot of dirt ……..the surface.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 131. 205. Books and pens are……..our tables
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 132. 206. We are …... a classroom ………..LTT.
+A. in
+B. on
+C. in/at
+Dap an: C
+
+-- 133. 207. The English course will end…….a Friday…...2 o’clock.
+A. in
+B. on/at
+C. at
+Dap an: C
+
+-- 134. 208. There is a conversion table…….The wall.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 135. 209. Some engines are made……..General Electric.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 136. 210. Lufthansa keeps its planes in good condition…...checking them regularly.
+A. in
+B. by
+C. at
+Dap an: C
+
+-- 137. 211. We have job tickets, so we can come to work…...public transportation.
+A. in
+B. by
+C. at
+Dap an: C
+
+-- 138. 212. The manuals are written……. Boeing.
+A. in
+B. on
+C. by
+Dap an: C
+
+-- 139. 213. Many of my colleagues live…….Frankfurt.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 140. 214. We spend our lunch time……..the canteen.
+A. in
+B. on
+C. at
+Dap an: C
+
+-- 141. 1 Type 1_1. Ngữ pháp chung Page 21 / 38 C. by 216. There are many pages and illustrations….the manuals.
+A. in
+B. on
+C. by
+Dap an: C
+
+-- 142. 217. He came to the base quickly…...taking his car and not the train.
+A. in
+B. on
+C. by
+Dap an: C
+
+-- 143. 218. Remove all dirt………. the structure.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 144. 219. I need my airline ID-card…...enter the Lufthansa base.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 145. 340 has a range…..12,800 kilometers.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 146. 221. …….fly you need a ticket.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 147. 222. I am………….Germany.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 148. 223. He removed the old carpet…….. the floor.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 149. 224. The fuel consumption…...older engines is quite high.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 150. 225. The module is damaged, so we must remove it………...the system
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 151. 226. Keep away…..running engines.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 152. 1 Type 1_1. Ngữ pháp chung Page 22 / 38 C. to 228. This plane is flying…….Frankfurt to Chicago at 1 o’clock.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 153. 229. The Fokker 50 has a cruising speed…... 510 km/h.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 154. 230. Electricians inspect the electrical parts…..the airplanes.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 155. 231. This part is made………Titanium.
+A. from
+B. of
+C. to
+Dap an: C
+
+-- 156. 232. Examine the part…...make sure that its condition is o.k.
+A. From
+B. Of
+C. to
+Dap an: C
+
+-- 157. 233. The airplanes have their pre-flight check…….each flight.
+A. after
+B. before
+C. behind
+Dap an: C
+
+-- 158. 234. The bus terminal is…...the airport terminal.
+A. after
+B. before
+C. in front of
+Dap an: C
+
+-- 159. 235. Passengers go on board…... they have checked in.
+A. after
+B. before
+C. behind
+Dap an: C
+
+-- 160. 236. Seat row 6 is……..seat row 5.
+A. in front of
+B. before
+C. behind
+Dap an: C
+
+-- 161. 237. ……the English course I go home directly.
+A. after
+B. before
+C. behind
+Dap an: C
+
+-- 162. 1 Type 1_1. Ngữ pháp chung Page 23 / 38 B. Before C. Behind 239. The cockpit in Lufthansa’s B747s is……..the First Class on the upper deck.
+A. in front of
+B. before
+C. behind
+Dap an: C
+
+-- 163. 240. ……..installing the rivets, recheck their seat.
+A. after
+B. before
+C. behind
+Dap an: C
+
+-- 164. 241. Take everything away from the inlet of the engine……...you start the engine.
+A. in front of
+B. before
+C. behind
+Dap an: C
+
+-- 165. 242. ……...beginning the repair work I read the working instructions.
+A. after
+B. before
+C. behind
+Dap an: C
+
+-- 166. 243. Usually you find the Economy Class……..the Business Class.
+A. after
+B. before
+C. behind
+Dap an: C
+
+-- 167. 244. …. ten flight attendants in its cabin crew
+A. There are
+B. There is
+C. Have
+Dap an: C
+
+-- 168. 737
+A. There are
+B. There is
+C. There was
+Dap an: C
+
+-- 169. 246. Last year, ____ one flight per day from Hamburg to Milan.
+A. There is
+B. There was
+C. There were
+Dap an: C
+
+-- 170. 30 minute break
+A. are
+B. were
+C. will be
+Dap an: C
+
+-- 171. 249. There (is / are / were) a life vest under each seat
+A. is
+B. are
+C. were
+Dap an: C
+
+-- 172. 250. There (is / are / was) shelves in our workshop for the storage of oxygen cylinders
+A. is
+B. are
+C. was
+Dap an: C
+
+-- 173. 340--300s
+A. are
+B. is
+C. was
+Dap an: C
+
+-- 174. 252. (____ ) the part within the necessary tolerances.
+A. do adjust
+B. do not adujst
+C. Adjust
+Dap an: C
+
+-- 175. 253. (____) this fluid for refilling if it is not approved
+A. take
+B. do not take
+C. do take
+Dap an: C
+
+-- 176. 254. (____) oxygen cylinders against extreme temperatures
+A. do not protect
+B. Protect
+C. did protect
+Dap an: C
+
+-- 177. 255. Never (____) the cabin doors open without safeties
+A. leave
+B. do not leave
+C. did leave
+Dap an: C
+
+-- 178. 256. (____) tag the part for better identification.
+A. care
+B. carefully
+C. never
+Dap an: C
+
+-- 179. 1 Type 1_1. Ngữ pháp chung Page 25 / 38 C. drive 258. Do not ____ the test switch while the test is in progress.
+A. Install
+B. push
+C. remove
+Dap an: C
+
+-- 180. 259. _______ the surface of the fuselage for cracks
+A. Inspect
+B. test
+C. remove
+Dap an: C
+
+-- 181. 260. _______parking brake before pushback
+A. set up
+B. test
+C. set
+Dap an: C
+
+-- 182. 262. _________gloves to protect your hands.
+A. set up
+B. bring
+C. wear
+Dap an: C
+
+-- 183. 263. _________ the tire pressure before flight.
+A. Inspect
+B. check
+C. set
+Dap an: C
+
+-- 184. 264. ________ use the improper tools for the job.
+A. do
+B. do not
+C. did
+Dap an: C
+
+-- 185. 265. ________re-use a deformed cotter pin
+A. do
+B. do not
+C. did
+Dap an: C
+
+-- 186. 266. How often a month ________ you have night shift
+A. do
+B. does
+C. do not
+Dap an: C
+
+-- 187. 1 Type 1_1. Ngữ pháp chung Page 26 / 38
+A. am
+B. is
+C. are
+Dap an: C
+
+-- 188. 319, and the B737 (__________) between Frankfurt and Hamburg.
+A. flies
+B. fly
+C. does not fly
+Dap an: C
+
+-- 189. 271. Men and women who (serve / do not serve / serves) the passengers on board are called flight attendants.
+A. serve
+B. do not serve
+C. serves
+Dap an: C
+
+-- 190. 272. What (do / does / does not) an upholsterer do at Lufthansa?
+A. do
+B. does
+C. does not
+Dap an: C
+
+-- 191. 320 co-pilot. He _________ short haul routes
+A. Flies
+B. Fly
+C. does fly
+Dap an: C
+
+-- 192. 274. The electricians _________the systems during the night-stop
+A. Press
+B. do press
+C. presses
+Dap an: C
+
+-- 193. 275. The pilot _________the landing gear during the approach
+A. extends
+B. extendes
+C. extend
+Dap an: C
+
+-- 194. 1 Type 1_1. Ngữ pháp chung Page 27 / 38 B. do not overhaul C. overhauls (2)
+A. overhaul
+B. do not overhaul
+C. overhauls
+Dap an: C
+
+-- 195. 2)
+A. did know
+B. knows
+C. known
+Dap an: C
+
+-- 196. 320 in Hamburg, you know it ____ to London.
+A. did fly
+B. flying
+C. is flying
+Dap an: C
+
+-- 197. 279. If a person listens at the classroom door, he knows we ________ English
+A. are learing
+B. did not learn
+C. learns
+Dap an: C
+
+-- 198. 280. That aircraft _____________ to Chicago at one o’clock
+A. are flying
+B. is flying
+C. am flying
+Dap an: C
+
+-- 199. 2)
+A. is doing
+B. am doing
+C. are doing
+Dap an: C
+
+-- 200. 284. Two mechanics _____________ that system for faults
+A. am checking
+B. are checking
+C. is checking
+Dap an: C
+
+-- 201. 1 Type 1_1. Ngữ pháp chung Page 28 / 38
+A. are flying
+B. is flying
+C. am flying
+Dap an: C
+
+-- 202. 2)
+A. comes
+B. come
+C. is coming
+Dap an: C
+
+-- 203. 2)
+A. have
+B. has
+C. had
+Dap an: C
+
+-- 204. 288. The B727 __________ in service until 1992
+A. was
+B. were
+C. are
+Dap an: C
+
+-- 205. 289. More than 90 million people __________ our passengers in 2010
+A. was
+B. were
+C. are
+Dap an: C
+
+-- 206. 290. There __________ several basic types of aircraft in service now
+A. are
+B. were
+C. was
+Dap an: C
+
+-- 207. 291. When did he _____________ the deformed washers?
+A. work
+B. worked
+C. is working
+Dap an: C
+
+-- 208. 292. He __________ the people the structural repair workshop yesterday
+A. Show
+B. Shaw
+C. showed
+Dap an: C
+
+-- 209. 293. They _____________ a new car last year
+A. buy
+B. bought
+C. buyed
+Dap an: C
+
+-- 210. 1 Type 1_1. Ngữ pháp chung Page 29 / 38 294. They _____________ on holiday in Sweden last week.
+A. be
+B. are
+C. were
+Dap an: C
+
+-- 211. 2)
+A. are
+B. was
+C. were
+Dap an: C
+
+-- 212. 297. __________there a special reason to go to Paris?
+A. are Is
+B. was
+C. were
+Dap an: C
+
+-- 213. 298. Where do you work?
+A. We work at Lufthansa
+B. We work in Lufthansa
+C. We work by Lufthansa
+Dap an: C
+
+-- 214. 299. The airplane could not land ……fog.
+A. because
+B. between
+C. due to
+Dap an: C
+
+-- 215. 300. My car is….. the house
+A. in front of
+B. before
+C. after
+Dap an: C
+
+-- 216. 301. Keep away…..sparks and flmaes
+A. to
+B. at
+C. from
+Dap an: C
+
+-- 217. 303. The bus shuttles…...the airport terminal and the base.
+A. before
+B. about
+C. between
+Dap an: C
+
+-- 218. 1 Type 1_1. Ngữ pháp chung Page 30 / 38 B. dute to C. according to 305. He works…… Condor/Cargo Technik in Frankfurt
+A. at
+B. on
+C. to
+Dap an: C
+
+-- 219. 306. The pilot left the cruising altitude…...a loss of pressure.
+A. because of
+B. about
+C. between
+Dap an: C
+
+-- 220. 307. You must work…...the safety regulations.
+A. because
+B. according to
+C. without
+Dap an: C
+
+-- 221. 308. These sentences were written…… an English teacher.
+A. with
+B. at
+C. by
+Dap an: C
+
+-- 222. 309. Keep the correct distance …...the fuel tanker and the plane.
+A. between
+B. dute to
+C. about
+Dap an: C
+
+-- 223. 310. The fan cowl panels are equipped ……locks.
+A. with
+B. within
+C. without
+Dap an: C
+
+-- 224. 311. Keep a distance of 25 feet…...airplanes when you park them.
+A. without
+B. between
+C. by
+Dap an: C
+
+-- 225. 312. Stop the fuel tanker 60 meters …... the aircraft nose.
+A. without
+B. from
+C. because
+Dap an: C
+
+-- 226. 313. You can see a black line…..the wings of our aircraft.
+A. on
+B. dute to
+C. before
+Dap an: C
+
+-- 227. 314. …...50 manhours are needed for this repair.
+A. to
+B. Appoximately
+C. after
+Dap an: C
+
+-- 228. 315. Do not repair gaps which are…...the limits.
+A. within
+B. of
+C. to
+Dap an: C
+
+-- 229. 318. …...installing the fasteners, recheck them.
+A. after
+B. of
+C. to
+Dap an: C
+
+-- 230. 319. It is required to examine the airplane…...each flight.
+A. before
+B. of
+C. to
+Dap an: C
+
+-- 231. 320. Washington DC is……a flight hour away from New York.
+A. before
+B. of
+C. about
+Dap an: C
+
+-- 232. 321. Remove all dirt……the structure.
+A. before
+B. from
+C. about
+Dap an: C
+
+-- 233. 322. Inspect the flanges……see if there are cracks or not.
+A. from
+B. to
+C. of
+Dap an: C
+
+-- 234. 323. Don’t re-use this piece…...of metal.
+A. from
+B. to
+C. of
+Dap an: C
+
+-- 235. 324. The metal is held in place…...flanges.
+A. between
+B. within
+C. about
+Dap an: C
+
+-- 236. 325. Do this work…...with the proper cleaner.
+A. about
+B. with
+C. of
+Dap an: C
+
+-- 237. 326. The crack may be….. 9 inches long, but no more.
+A. about
+B. with
+C. of
+Dap an: C
+
+-- 238. 327. Check this part…... make sure that its condition is ok.
+A. from
+B. on
+C. to
+Dap an: C
+
+-- 239. 1 Type 1_1. Ngữ pháp chung Page 32 / 38 B. to C. on 329. …...you start the repair, provide electrical power.
+A. from
+B. before
+C. after
+Dap an: C
+
+-- 240. 330. You will find details on the material…...table 1.
+A. on
+B. before
+C. at
+Dap an: C
+
+-- 241. 332. Fix the part…...Sealant BMS 5 -95.
+A. without
+B. with
+C. from
+Dap an: C
+
+-- 242. 333. Never do this work…...wearing goggles.
+A. without
+B. with
+C. from
+Dap an: C
+
+-- 243. 334. Remove all dirt…... the parts.
+A. to
+B. at
+C. from
+Dap an: C
+
+-- 244. 335. He comes to work together…...his colleague
+A. with
+B. on
+C. at
+Dap an: C
+
+-- 245. 320 cockpit…...the wall.
+A. with
+B. on
+C. at
+Dap an: C
+
+-- 246. 337. Examine the structure…... find the dimension of the scratches.
+A. at
+B. to
+C. on
+Dap an: C
+
+-- 247. 338. You find the arrival and departure times of the flights…... the timetable.
+A. in
+B. on
+C. to
+Dap an: C
+
+-- 248. 339. There are 16 sentences…...his page.
+A. on
+B. in
+C. to
+Dap an: C
+
+-- 249. 1 Type 1_1. Ngữ pháp chung Page 33 / 38 B. must C. has to 341. Standby altimeters …...be operative on all flights.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 250. 342. He…... take his car whenever he has night shift.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 251. 343. When you check in for a flight, you…...show your Lufthansa identity card.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 252. 344. The passengers …...remain seated while the aircraft is taxiing.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 253. 345. You…...check this edge for nicks.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 254. 346. The pilot…... switch off the engines before the passengers leave the plane.
+A. have to
+B. must
+C. has to A. The mechanics…...calculate the amount of trip fuel before fueling. B. have to C. must has to
+Dap an: C
+
+-- 255. 347. For the English course you…...be here at eight o’clock.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 256. 348. Our students…...have at least 75 % to pass a test
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 257. 349. Flight crews …...be on board before the passengers board the plane.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 258. 350. To fly, you…... have a ticket.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 259. 1 Type 1_1. Ngữ pháp chung Page 34 / 38 B. must C. has to 352. He…...help his colleague to change the shaft of the engine.
+A. have to
+B. must
+C. has to
+Dap an: C
+
+-- 260. 354. Lufthansa Technik ………. our employer.
+A. Is
+B. Are
+C. The
+Dap an: C
+
+-- 261. 355. The teacher ………. an employee of Lufthansa Technical Training.
+A. Are
+B. Is
+C. Am
+Dap an: C
+
+-- 262. 356. Where ………. you from?
+A. Are
+B. Is
+C. The
+Dap an: C
+
+-- 263. 357. I ………. from Germany and my boss ………. from Germany, too.
+A. Am / Are
+B. am / Is
+C. Is / Are
+Dap an: C
+
+-- 264. 360. The two planes in the hangar ………. the newest ones in the fleet.
+A. Is
+B. Am
+C. Are
+Dap an: C
+
+-- 265. 361. Heathrow, Orly and Rhine Main ………. the biggest airports in Europe
+A. Are
+B. Is
+C. Am
+Dap an: C
+
+-- 266. 362. This ………. an English lesson.
+A. Are
+B. Is
+C. Am
+Dap an: C
+
+-- 267. 364. Ethyl alcohol and other aviation fluids ………. flammable.
+A. Are
+B. Is
+C. Am
+Dap an: C
+
+-- 268. 365. This cleaner ………. not toxic, it ………. harmless to your skin.
+A. Is / Are
+B. Are / Is
+C. Is / Is
+Dap an: C
+
+-- 269. 366. The body of a Fokker 50 is ………. .
+A. Very fast
+B. Narrow
+C. Toxic
+Dap an: C
+
+-- 270. 369. This new engine ………. .
+A. Is powerful
+B. Are flammable
+C. Is flame
+Dap an: C
+
+-- 271. 371. Ethyl alcohol ………. .
+A. Is flammable
+B. is expensive
+C. Big
+Dap an: C
+
+-- 272. 380s are ………. .
+A. Very big
+B. Sticky
+C. mall
+Dap an: C
+
+-- 273. 373. Spare parts ………. .
+A. Is new
+B. Are new
+C. New
+Dap an: C
+
+-- 274. 377. Many German cities ………. airports.
+A. Have
+B. Has
+C. Not both A and B
+Dap an: C
+
+-- 275. 379. New York ………. three airports.
+A. Have
+B. Has
+C. Not both A and B
+Dap an: C
+
+-- 276. 380. I ………. a ticket to fly to England
+A. Has
+B. Have
+C. Has not
+Dap an: C
+
+-- 277. 381. Mechanics ………. special tools at their places of work.
+A. Have
+B. Has
+C. Is
+Dap an: C
+
+-- 278. 382. The B747 -200 ………. a flight engineer
+A. Have
+B. Has
+C. Is
+Dap an: C
+
+-- 279. 320 ………. a pilot and a co-pilot, but no flight engineer.
+A. Has
+B. Have
+C. Has not
+Dap an: C
+
+-- 280. 384. You ………. Lufthansa identification cards
+A. Have
+B. Has
+C. Are
+Dap an: C
+
+-- 281. 385. Farnkfurt airport ………. a railway station under the airport.
+A. Have
+B. Has
+C. Be
+Dap an: C
+
+-- 282. 386. Maintenance Manuals ………. instructions and illustrations in them.
+A. Has
+B. Have
+C. Has not
+Dap an: C
+
+-- 283. 388. I ………. .the required qualifications for my job.
+A. Has
+B. Has not
+C. Have
+Dap an: C
+
+-- 284. 340 ………. four engines.
+A. Has
+B. Have
+C. Haven't
+Dap an: C
+
+-- 285. 390. One version of the B737 ………. 141 seats.
+A. Has
+B. Have
+C. Are
+Dap an: C
+
+-- 286. 391. We ………. different English instructions in our workshop.
+A. Has
+B. Have
+C. Are
+Dap an: C
+
+-- 287. 392. Our mechanics ………. a special airport ID-card which allows them to enter the apron.
+A. Has
+B. Have
+C. Are
+Dap an: C
+
+-- 288. 393. Lufthansa and LOT ………. airlines
+A. Are
+B. Is
+C. Have
+Dap an: C
+
+-- 289. 394. Lufthansa ………. training centers for technical apprentices in Hamburg, Frankfurt and Munich
+A. Has
+B. Are
+C. Have
+Dap an: C
+
+-- 290. 395. There ………. many big international airports in Europe
+A. Is
+B. Are
+C. Has
+Dap an: C
+
+-- 291. 396. The MD11 freighter ………. three CF6 -80C2 engines.
+A. Has
+B. Have
+C. Are
+Dap an: C
+
+-- 292. 397. The 737 -500 ………. a Boeing plane. It ………. two engines under the wings.
+A. Is / Are
+B. Is / Has
+C. Are / Have
+Dap an: C
+
+-- 293. 400. The crane ………. Lufthansa’s company symbol
+A. Have
+B. Has
+C. Is
+Dap an: C
